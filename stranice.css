@@ -1,0 +1,184 @@
+/* Podstranice po strukama i alati. Boje i osnovni elementi dolaze iz style.css. */
+.mrvice { max-width: var(--wrap); margin: 0 auto; padding: 0 24px; display: flex; flex-wrap: wrap; gap: 4px 10px; font-size: 15px; color: var(--muted); }
+.mrvice a { color: var(--muted); padding: 6px 0; }
+.mrvice span { padding: 6px 0; }
+.odjeljak { max-width: var(--wrap); margin: 0 auto; padding: 40px 24px; }
+.podnaslov { margin-top: 12px; color: var(--muted); max-width: 40em; }
+
+/* ---------- Uvod: tekst i A4 zapisnik na zelenoj ploči ---------- */
+.uvodnik { max-width: var(--wrap); margin: 0 auto; padding: 24px 24px 40px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: 48px; align-items: start; }
+.uvodnik h1 { font-size: clamp(32px, 4.3vw, 50px); letter-spacing: -0.03em; line-height: 1.06; text-wrap: balance; }
+.uvodnik-tekst { padding-top: 24px; }
+.ploca { background: var(--green); border-radius: 28px; padding: 28px; }
+.ploca figcaption { margin-top: 14px; font-size: 14px; color: var(--white); }
+.a4 { background: var(--white); border-radius: 4px; padding: 26px 26px 22px; font-size: 14px; line-height: 1.4; box-shadow: 0 20px 44px rgba(0, 0, 0, .3); }
+.a4 p { margin: 0; }
+.a4-vrh { display: flex; justify-content: space-between; gap: 16px; padding-bottom: 10px; border-bottom: 3px solid var(--green); }
+.a4-vrh span { display: block; font-size: 13px; color: var(--muted); }
+.a4-broj { text-align: right; flex: none; }
+.a4-broj strong { color: var(--green); font-size: 16px; }
+.a4 .a4-naslov { margin: 14px 0 10px; font-size: 17px; font-weight: 800; }
+.a4-podaci { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 16px; padding: 12px 14px; border: 1px solid var(--line); border-radius: 8px; }
+.a4-podaci dt { font-size: 12px; font-weight: 700; color: var(--muted); }
+.a4 .a4-pod { margin: 14px 0 6px; font-weight: 800; color: var(--green-dark); }
+.a4-slike { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.a4-slike img { width: 100%; border: 1px solid var(--line); border-radius: 4px; }
+.a4-slike p { margin-top: 5px; font-size: 13px; line-height: 1.35; color: var(--muted); }
+.a4-slike b { color: var(--green-dark); }
+.a4-lista { list-style: none; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 5px 16px; }
+.a4-lista li { position: relative; padding-left: 22px; }
+.a4-lista li::before { content: ""; position: absolute; left: 4px; top: 2px; width: 6px; height: 11px; border: solid var(--green); border-width: 0 2px 2px 0; transform: rotate(45deg); }
+.a4-potpisi { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 16px; }
+.a4-potpisi span { font-size: 12px; font-weight: 700; color: var(--muted); }
+.a4-potpisi svg { display: block; width: 130px; height: 34px; }
+.a4-potpisi path { fill: none; stroke: var(--ink); stroke-width: 2; stroke-linecap: round; }
+.a4-potpisi strong { display: block; border-top: 1px solid var(--ink); padding-top: 4px; font-size: 13px; }
+
+/* ---------- Tekstualni dijelovi ---------- */
+.tekst p { max-width: 42em; font-size: 20px; }
+.tekst p + p { margin-top: 18px; }
+.sporovi { margin-top: 28px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; }
+.sporovi > div { border-top: 4px solid var(--orange); padding-top: 16px; }
+.sporovi dt { font-weight: 800; font-size: 20px; line-height: 1.25; }
+.sporovi dd { margin-top: 10px; color: var(--muted); }
+.snimke-pojas { background: var(--white); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); margin: 24px 0; }
+.snimke-pojas .odjeljak { padding-top: 56px; padding-bottom: 56px; }
+.faze { margin-top: 28px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; }
+.faze h3 { font-size: 20px; color: var(--green-dark); }
+.faze .checks { margin-top: 14px; }
+.postupak { display: grid; grid-template-columns: 1fr auto; gap: 56px; align-items: center; }
+.postupak img { width: 230px; border: 7px solid var(--ink); border-radius: 28px; }
+.postupak ol { list-style: none; padding: 0; margin-top: 28px; display: grid; gap: 22px; counter-reset: korak; }
+.postupak li { counter-increment: korak; display: grid; grid-template-columns: 44px 1fr; align-items: baseline; font-size: 19px; max-width: 36em; }
+.postupak li::before { content: counter(korak); font-weight: 800; font-size: 34px; line-height: 1; color: var(--green); }
+.napomena { background: var(--green-tint); border-radius: 16px; padding: 28px 32px; }
+.napomena h2 { font-size: 24px; }
+.napomena p { margin-top: 10px; max-width: 48em; }
+.sve-struke { margin-top: 24px; }
+.sve-struke a { display: inline-block; padding: 8px 0; }
+
+/* ---------- Alati: obrazac ---------- */
+.alat-uvod { max-width: var(--wrap); margin: 0 auto; padding: 16px 24px 8px; }
+.alat-uvod h1 { font-size: clamp(30px, 4.2vw, 46px); letter-spacing: -0.03em; line-height: 1.08; max-width: 20em; text-wrap: balance; }
+.alat-uvod .lead { margin-top: 16px; max-width: 40em; }
+.alat { max-width: var(--wrap); margin: 0 auto; padding: 24px; display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 32px; align-items: start; }
+.obrazac { background: var(--white); border: 1px solid var(--line); border-radius: 20px; padding: 28px; display: grid; gap: 28px; }
+.obrazac fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
+.obrazac legend, .polje label { padding: 0; font-weight: 700; font-size: 18px; }
+.polje .pomoc { margin-top: 4px; font-size: 15px; line-height: 1.45; color: var(--muted); }
+.unos { display: flex; align-items: center; gap: 16px; margin-top: 10px; }
+.unos input[type="range"] { flex: 1; min-width: 0; height: 44px; margin: 0; accent-color: var(--green); cursor: pointer; }
+.iznos { flex: none; display: flex; align-items: center; border: 2px solid var(--line); border-radius: 12px; background: var(--white); }
+.iznos:focus-within { border-color: var(--green); }
+.iznos input { width: 86px; border: 0; background: none; padding: 10px 4px 10px 12px; font: inherit; font-weight: 700; color: var(--ink); text-align: right; font-variant-numeric: tabular-nums; }
+.iznos input:focus-visible { outline: none; }
+.iznos span { padding-right: 12px; color: var(--muted); }
+.izbor { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 10px; }
+.izbor label { position: relative; font-size: 16px; text-align: center; cursor: pointer; }
+.izbor input { position: absolute; opacity: 0; width: 100%; height: 100%; inset: 0; margin: 0; cursor: pointer; }
+.izbor span { display: grid; place-items: center; min-height: 50px; padding: 8px 6px; border: 2px solid var(--line); border-radius: 12px; font-weight: 700; line-height: 1.2; }
+.izbor input:checked + span { border-color: var(--green); background: var(--green-tint); color: var(--green-dark); }
+.izbor input:focus-visible + span { outline: 3px solid var(--orange); outline-offset: 3px; }
+.razrada { margin-top: 10px; font-size: 15px; color: var(--muted); }
+.objasni { margin-top: 10px; border-radius: 12px; background: var(--paper); }
+.objasni summary { cursor: pointer; padding: 12px 16px; font-weight: 700; font-size: 16px; color: var(--green); }
+.objasni p, .objasni table { margin: 0 16px 14px; font-size: 16px; }
+.objasni table { width: calc(100% - 32px); border-collapse: collapse; }
+.objasni td { padding: 6px 0; border-bottom: 1px solid var(--line); }
+.objasni td:last-child { text-align: right; font-weight: 700; white-space: nowrap; }
+
+/* ---------- Kalkulator: rezultat ---------- */
+.rezultat { position: sticky; top: 16px; background: var(--green); color: var(--white); border-radius: 20px; padding: 28px; }
+.rezultat h2 { font-size: 20px; letter-spacing: 0; }
+.glavna { margin-top: 8px; font-size: clamp(56px, 7vw, 80px); font-weight: 800; line-height: 1; letter-spacing: -0.04em; font-variant-numeric: tabular-nums; }
+.glavna small { font-size: .36em; letter-spacing: 0; font-weight: 700; }
+.rezultat .uz { margin-top: 8px; }
+.rezultat dl { margin-top: 22px; }
+.rezultat dl div { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 12px 0; border-top: 1px solid rgba(255, 255, 255, .35); }
+.rezultat dd { font-weight: 800; font-size: 22px; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.upozorenje { margin-top: 14px; padding: 12px 14px; border-radius: 12px; background: var(--white); color: var(--ink); font-size: 16px; line-height: 1.45; }
+.upozorenje:empty { display: none; }
+.poziv { max-width: var(--wrap); margin: 8px auto 32px; padding: 0 24px; }
+.poziv > div { background: var(--white); border: 2px solid var(--orange); border-radius: 20px; padding: 28px 32px; display: grid; grid-template-columns: 1fr auto; gap: 24px 40px; align-items: center; }
+.poziv p { font-size: 20px; line-height: 1.45; }
+.poziv .button { text-align: center; }
+.tablica { width: 100%; max-width: 640px; margin-top: 24px; border-collapse: collapse; }
+.tablica th, .tablica td { text-align: left; padding: 12px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+.tablica td:last-child, .tablica th:last-child { text-align: right; white-space: nowrap; padding-left: 16px; }
+.uski p, .uski ul { max-width: 42em; margin-top: 16px; }
+.uski .izvori { font-size: 15px; color: var(--muted); }
+/* Na mobitelu rezultat stoji uz dno dok se pomiču klizači. */
+.brzi { display: none; }
+
+/* ---------- PDF alat ---------- */
+.polje input[type="text"], .polje textarea { display: block; width: 100%; margin-top: 8px; padding: 13px 14px; border: 2px solid var(--line); border-radius: 12px; background: var(--white); color: var(--ink); font: inherit; }
+.polje input[type="text"]:focus, .polje textarea:focus { border-color: var(--green); }
+.polje textarea { min-height: 112px; resize: vertical; }
+.polja { display: grid; gap: 20px; }
+.slike { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 12px; }
+.slika { position: relative; }
+.slika input { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: pointer; font-size: 0; }
+.slika label { display: grid; place-items: center; align-content: center; gap: 4px; aspect-ratio: 4 / 3; padding: 10px; border: 2px dashed var(--green); border-radius: 14px; background: var(--green-tint); text-align: center; font-weight: 800; line-height: 1.25; color: var(--green-dark); overflow: hidden; }
+.slika label small { font-size: 14px; font-weight: 400; color: var(--muted); }
+.slika input:focus-visible + label { outline: 3px solid var(--orange); outline-offset: 3px; }
+.slika canvas { display: none; }
+.slika.ima canvas { display: block; position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; border: 2px solid var(--green); border-radius: 14px; background: var(--white); pointer-events: none; }
+.slika .oznaka { display: none; }
+.slika.ima .oznaka { display: block; position: absolute; left: 8px; top: 8px; padding: 2px 10px; border-radius: 8px; background: var(--white); font-size: 15px; font-weight: 800; pointer-events: none; }
+.slika.ima .ukloni { display: block; }
+.ukloni { display: none; position: absolute; right: 6px; top: 6px; min-width: 44px; min-height: 44px; border: 0; border-radius: 10px; background: var(--ink); color: var(--white); font: inherit; font-size: 15px; font-weight: 700; padding: 0 12px; cursor: pointer; }
+.stavka { display: grid; grid-template-columns: 48px 1fr; align-items: center; margin-top: 10px; }
+.stavka input[type="checkbox"] { width: 28px; height: 28px; margin: 0; accent-color: var(--green); cursor: pointer; }
+.stavka input[type="text"] { margin-top: 0; }
+button.button { border: 0; font-family: inherit; cursor: pointer; width: 100%; }
+button.button:disabled { opacity: .6; cursor: progress; }
+.poruka { min-height: 1.5em; font-weight: 700; }
+.poruka.greska { color: #B3261E; }
+.mali { font-size: 15px; color: var(--muted); }
+.pregled { position: sticky; top: 16px; }
+.pregled .a4-slike .prazno { display: grid; place-items: center; aspect-ratio: 4 / 3; border: 1px solid var(--line); border-radius: 4px; background: var(--paper); font-size: 13px; color: var(--muted); }
+.pregled .a4-slike canvas { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: contain; border: 1px solid var(--line); border-radius: 4px; display: block; }
+.pregled .a4-podaci .cijelo { grid-column: 1 / -1; }
+.pregled dd, .pregled strong, .pregled li { overflow-wrap: anywhere; }
+.pregled dd { white-space: pre-line; }
+.a4-dno { margin-top: 18px !important; padding-top: 8px; border-top: 1px solid var(--line); font-size: 12px; color: var(--muted); }
+.usporedba { max-width: var(--wrap); margin: 0 auto; padding: 8px 24px 40px; scroll-margin-top: 16px; }
+.usporedba > div { background: var(--white); border: 2px solid var(--green); border-radius: 20px; padding: 32px; }
+.usporedba table { width: 100%; margin-top: 20px; border-collapse: collapse; }
+.usporedba th, .usporedba td { padding: 12px 14px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+.usporedba th:first-child, .usporedba td:first-child { padding-left: 0; }
+.usporedba tbody th { font-weight: 700; }
+.usporedba tr > :last-child { background: var(--green-tint); }
+.usporedba .actions { margin-top: 24px; }
+[hidden] { display: none !important; }
+
+@media (max-width: 880px) {
+  .uvodnik, .alat, .postupak { grid-template-columns: minmax(0, 1fr); gap: 32px; }
+  .uvodnik { padding-top: 12px; }
+  .uvodnik-tekst { padding-top: 8px; }
+  .uvodnik .button, .final .button, .poziv .button, .usporedba .button { display: block; text-align: center; }
+  .sporovi, .faze { grid-template-columns: 1fr; gap: 28px; }
+  .odjeljak { padding: 32px 24px; }
+  .tekst p { font-size: 18px; }
+  .rezultat, .pregled { position: static; }
+  .brzi { position: sticky; bottom: 0; z-index: 1; display: flex; justify-content: space-between; gap: 12px; margin: 0 -28px -28px; padding: 14px 28px; border-radius: 0 0 19px 19px; background: var(--green); color: var(--white); }
+  .brzi b { margin-left: 4px; font-size: 22px; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .obrazac input, .obrazac summary { scroll-margin-bottom: 80px; }
+  .poziv > div { grid-template-columns: 1fr; padding: 24px; }
+  .poziv p { font-size: 18px; }
+}
+@media (max-width: 620px) {
+  .ploca { margin: 0 -12px; padding: 14px; border-radius: 20px; }
+  .a4 { padding: 18px 16px; font-size: 13px; }
+  .a4-slike { gap: 8px; }
+  .a4-lista { grid-template-columns: 1fr; }
+  .obrazac { padding: 20px 16px; gap: 24px; }
+  .brzi { margin: 0 -16px -20px; padding: 12px 16px; }
+  .alat { padding: 16px 12px; }
+  .rezultat { padding: 24px 20px; }
+  .napomena { padding: 22px 20px; }
+  .usporedba { padding: 8px 12px 32px; }
+  .usporedba > div { padding: 24px 16px; }
+  .usporedba th, .usporedba td { padding: 10px 8px; font-size: 15px; }
+}
+@media (max-width: 880px) { .pregled { display: none; } }

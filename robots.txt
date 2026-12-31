@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ivanvalentic231-web.github.io/fotozapisnik/sitemap.xml

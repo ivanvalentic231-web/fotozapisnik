@@ -1,0 +1,569 @@
+{
+  "azurirano": "2026-12-31",
+  "struke": [
+    {
+      "slug": "zapisnik-servis-klime",
+      "slika": "klima",
+      "kratko": "Servis i montaža klime",
+      "sazetak": "Filtri i isparivač prije i poslije, vakuumiranje i odvod kondenzata.",
+      "title": "Zapisnik o servisu klime s fotografijama (PDF) | FotoZapisnik",
+      "description": "Zapisnik o servisu i montaži klime ili dizalice topline: filtri prije i poslije, kontrolna lista od 5 točaka i potpis. PDF na mobitelu, i bez interneta.",
+      "h1": "Zapisnik o servisu klime koji klijent dobije prije nego što odeš.",
+      "lead": "Snimi filtar i isparivač prije i poslije, označi pet točaka servisa i pošalji uredan A4 PDF. Klijent vidi što je platio, a ti imaš trag za iduću sezonu.",
+      "uvod": [
+        "Servis klime ima jednu nezgodnu osobinu: kad je dobro napravljen, ne vidi se. Klijent čuje da uređaj radi, kao što je radio i jutros, i pita se što je zapravo platio. Fotografija filtra punog prašine pokraj istog filtra nakon pranja odgovara na to pitanje bolje od svakog objašnjenja.",
+        "Kod montaže je obrnuto. Posao se vidi, ali ono najvažnije ostane iza obloge: pertlani spojevi, izolacija cijevi, pad odvoda kondenzata. Ako klima u drugoj sezoni počne kapati po zidu, slika otvorene trase štedi ti raspravu i nepotrebno razbijanje."
+      ],
+      "sporovi": [
+        {"naslov": "„Prije servisa je bolje hladila.”", "tekst": "Zapiši temperaturu zraka na ulazu i izlazu unutarnje jedinice prije i nakon servisa i upiši je u napomenu. Brojka s datumom zaustavi raspravu o dojmu."},
+        {"naslov": "Kondenzat curi po fasadi ili zidu", "tekst": "Snimi probu odvoda vodom i kraj cijevi u trenutku predaje. Ako netko kasnije pomakne crijevo ili začepi ispust, vidi se da je na dan servisa odvod radio."},
+        {"naslov": "Ogrebotina na zidu koja je već bila tu", "tekst": "Jedna široka fotografija zida i poda prije nego što otvoriš alat rješava pitanje tko je oštetio boju ili parket."}
+      ],
+      "snimke": [
+        {"faza": "Prije početka", "stavke": ["Cijela unutarnja jedinica sa zidom oko nje", "Filtri i isparivač onakvi kakve si zatekao", "Natpisna pločica s modelom i vrstom radne tvari"]},
+        {"faza": "Dok je otvoreno", "stavke": ["Spojevi cijevi prije izoliranja i zatvaranja obloge", "Vakuummetar pri vakuumiranju nove instalacije", "Pad i trasa odvoda kondenzata"]},
+        {"faza": "Prije odlaska", "stavke": ["Očišćeni filtri i isparivač iz istog kuta", "Vanjska jedinica: nosači, antivibracijski podlošci, spojevi", "Uključen uređaj i uredan prostor"]}
+      ],
+      "koraci": [
+        "Upiši klijenta, adresu i model uređaja. Podaci tvog obrta već su u zaglavlju.",
+        "Snimi filtre prije i poslije te prođi svoju kontrolnu listu za servis ili montažu.",
+        "Potpiši se prstom i pošalji PDF na WhatsApp ili Viber dok još spremaš alat."
+      ],
+      "napomena": {"naslov": "Što ovaj zapisnik ne zamjenjuje", "tekst": "Za opremu s 5 tona CO₂ ekvivalenta ili više vodi se propisana servisna kartica (obrazac SK 1), a provjeru propuštanja radi ovlaštena osoba. Tipična kućna split klima s oko 1 kg plina R32 ispod je tog praga. FotoZapisnik je potvrda klijentu o obavljenom poslu i dolazi uz propisane evidencije, ne umjesto njih."},
+      "primjer": {
+        "obrt": "Klima servis Marić", "adresa_obrta": "Ilica 210, 10000 Zagreb", "tel": "091 234 5678",
+        "broj": "2026-041", "datum": "18. 5. 2026.", "klijent": "Ivana Babić", "adresa": "Trnsko 14, Zagreb",
+        "vrsta": "Godišnji servis klime 3,5 kW", "vrijeme": "09:00–10:15",
+        "prije": {"opis": "filtar zasićen prašinom", "sat": "09:08", "alt": "Ilustracija: otvorena unutarnja jedinica klime sa zaprljanim filtrom"},
+        "poslije": {"opis": "filtar opran, isparivač dezinficiran", "sat": "10:02", "alt": "Ilustracija: ista jedinica s čistim filtrom"},
+        "lista": ["Filtri oprani i osušeni", "Isparivač očišćen i dezinficiran", "Odvod kondenzata ispitan vodom", "Spojevi pregledani, bez tragova ulja", "Hlađenje i grijanje ispitani"]
+      },
+      "faq": [
+        {"p": "Što treba pisati u zapisniku o servisu klime?", "o": "Podaci izvođača i klijenta, adresa, model uređaja, datum i vrijeme rada, popis obavljenog (filtri, isparivač, odvod kondenzata, pregled spojeva, proba rada), uočeni nedostaci i potpis. Fotografije filtra prije i poslije nisu propisane za kućne uređaje, ali su klijentu najuvjerljiviji dio."},
+        {"p": "Je li godišnji servis kućne klime zakonska obveza?", "o": "Za tipičnu kućnu split klimu nije: provjere propuštanja obvezne su za opremu s 5 tona CO₂ ekvivalenta ili više. Neki proizvođači redovit servis ovlaštenog servisera traže kao uvjet jamstva, pa je uredan zapisnik s datumom koristan i klijentu."},
+        {"p": "Mogu li isti zapisnik koristiti za dizalicu topline?", "o": "Da. Kontrolnu listu prilagodiš: čišćenje hvatača nečistoće, tlak u sustavu grijanja, stanje vanjske jedinice, postavke regulacije i proba rada. Svoju listu možeš spremiti kao zadanu u Postavkama."},
+        {"p": "Kako da klijenta podsjetim na idući servis?", "o": "U kontrolnu listu dodaj „Dogovoren sljedeći servis”, a mjesec upiši u napomenu. Zapisnik ostaje spremljen u aplikaciji, pa iduće godine pretragom po imenu nađeš što je i kada rađeno."}
+      ],
+      "alat_kalkulator": "Servis klime često se nudi po fiksnoj cijeni. Provjeri pokriva li ona i vožnju u sezoni.",
+      "alat_demo": "Slikaj filtar prije i poslije i složi prvi PDF bez instalacije.",
+      "srodne": ["zapisnik-centralno-grijanje-kotlovnice", "zapisnik-solarna-elektrana", "primopredajni-zapisnik-elektroinstalacije"]
+    },
+    {
+      "slug": "zapisnik-solarna-elektrana",
+      "slika": "solar",
+      "kratko": "Solarne elektrane",
+      "sazetak": "Krov prije montaže, nosači, prodori i stanje pri puštanju u pogon.",
+      "title": "Zapisnik o montaži solarne elektrane (PDF) | FotoZapisnik",
+      "description": "Primopredaja solarne elektrane s fotografijama: krov prije montaže, nosači i prodori, izmjenjivač, kontrolna lista i potpis u A4 PDF-u. Radi i bez signala.",
+      "h1": "Primopredaja solarne elektrane s dokazom što je ispod panela.",
+      "lead": "Kad se paneli spuste, nosači, prodori i kabelska trasa više se ne vide. Snimi ih na krovu, označi točke puštanja u pogon i klijentu predaj uredan PDF.",
+      "uvod": [
+        "Vlasnik solarne elektrane na krov se penje rijetko ili nikad. Vidi aplikaciju s proizvodnjom i račun za struju. Ako za dvije godine na stropu potkrovlja izbije mrlja, prvi osumnjičeni bit će monter panela, i to bez obzira na to što je pokrov bio star trideset godina.",
+        "Zato se posao dokumentira u dva navrata: krov kakav si zatekao i svaki prodor prije nego što ga panel pokrije. To je pola sata slikanja koje vrijedi više od bilo koje klauzule u ponudi."
+      ],
+      "sporovi": [
+        {"naslov": "Prokišnjavanje nakon montaže", "tekst": "Fotografije napuklog crijepa prije početka i svakog zabrtvljenog prodora pokazuju što je zatečeno, a što izvedeno. Bez njih je riječ protiv riječi."},
+        {"naslov": "„Proizvodi manje nego što ste rekli.”", "tekst": "U zapisnik upiši broj i snagu modula, orijentaciju, nagib i sjene koje su postojale na dan montaže. Dimnjak ili susjedov bor na slici objasne razliku."},
+        {"naslov": "Tko je što predao", "tekst": "Klijent potpisom potvrdi da je dobio upute, pristup nadzoru proizvodnje i dokumentaciju opreme. Kasniji upit „nitko mi to nije pokazao” tada ima odgovor."}
+      ],
+      "snimke": [
+        {"faza": "Prije početka", "stavke": ["Pokrov po plohama, s napuklim i pomaknutim crjepovima", "Mjesto za izmjenjivač i postojeći razvodni ormar", "Sjene: dimnjak, antena, drveće"]},
+        {"faza": "Dok je otvoreno", "stavke": ["Kuke i nosači učvršćeni u rogove", "Brtvljenje svakog prodora kroz pokrov", "Kabelska trasa, konektori i uzemljenje konstrukcije"]},
+        {"faza": "Prije odlaska", "stavke": ["Gotovo polje modula iz istog kuta", "Izmjenjivač s oznakama i zaslonom u radu", "Zaštitni uređaji i natpisi u ormaru"]}
+      ],
+      "koraci": [
+        "Upiši investitora, adresu i snagu elektrane. Na krovu ti za to ne treba signal.",
+        "Slikaj do šest snimaka prije i šest poslije; prodore i nosače opiši u nekoliko riječi.",
+        "U podnožju kuće klijent potpiše primitak, a PDF odmah ode njemu i u ured."
+      ],
+      "napomena": {"naslov": "Što ovaj zapisnik ne zamjenjuje", "tekst": "Ispitni listovi mjerenja (napon praznog hoda, struja, otpor izolacije, polaritet, uzemljenje) prema normi IEC 62446-1 i dokumentacija za priključenje na mrežu zasebni su dokumenti. FotoZapisnik pokazuje stanje i primopredaju, a mjerne protokole priložiš uz njega."},
+      "primjer": {
+        "obrt": "Solar montaža Vuković d.o.o.", "adresa_obrta": "Splitska 48, 21000 Split", "tel": "091 234 5678",
+        "broj": "2026-017", "datum": "9. 9. 2026.", "klijent": "Obitelj Perković", "adresa": "Put Brda 6, Kaštel Stari",
+        "vrsta": "Montaža elektrane 6,6 kW, 15 modula", "vrijeme": "07:30–16:40",
+        "prije": {"opis": "južna ploha, dva napukla crijepa zamijenjena", "sat": "07:46", "alt": "Ilustracija: krov s crijepom prije montaže panela"},
+        "poslije": {"opis": "15 modula postavljeno, prodori zabrtvljeni", "sat": "15:58", "alt": "Ilustracija: isti krov s poljem solarnih panela"},
+        "lista": ["Nosači učvršćeni u rogove", "Prodori kroz pokrov zabrtvljeni", "Konstrukcija uzemljena", "Izmjenjivač pušten u probni rad", "Klijentu objašnjeno isključenje u nuždi"]
+      },
+      "faq": [
+        {"p": "Što snimiti prije nego što se paneli postave?", "o": "Sve što će panel pokriti: stanje crijepa ili lima, mjesta kuka i nosača, brtvljenje prodora, spoj uzemljenja i kabelsku trasu. Svaku fotografiju kratko opiši položajem, primjerice „treći red, desno od dimnjaka”."},
+        {"p": "Je li ovo dovoljno za puštanje elektrane u pogon?", "o": "Nije samo po sebi. Za puštanje u pogon i priključenje trebaju ispitni protokoli i propisana dokumentacija ovlaštenih osoba. Zapisnik s fotografijama je primopredajni dokument prema klijentu i tvoj trag o izvedbi."},
+        {"p": "Koliko fotografija stane u jedan zapisnik?", "o": "Do šest prije i šest poslije. Za veću elektranu napravi zasebne zapisnike po fazama, na primjer konstrukcija, moduli i izmjenjivač, pa svaki ima svoj broj, datum i potpis."},
+        {"p": "Radi li na krovu bez mobilnog signala?", "o": "Da. Fotografiranje, kontrolna lista, potpis i izrada PDF-a rade bez interneta. Veza ti treba tek kad PDF šalješ preko WhatsAppa, Vibera ili e-maila."}
+      ],
+      "alat_kalkulator": "Rad na visini, dva čovjeka i kombi: provjeri koju satnicu ekipa stvarno mora naplatiti.",
+      "alat_demo": "Isprobaj izgled zapisnika sa slikom krova prije i poslije montaže.",
+      "srodne": ["primopredajni-zapisnik-elektroinstalacije", "zapisnik-krovopokrivacki-radovi", "zapisnik-servis-klime"]
+    },
+    {
+      "slug": "zapisnik-vodoinstalater-sanacija",
+      "slika": "voda",
+      "kratko": "Vodoinstalateri i sanacija",
+      "sazetak": "Mjesto puknuća, opseg vlage i dokaz popravka za osiguranje.",
+      "title": "Zapisnik o sanaciji puknuća cijevi za osiguranje | FotoZapisnik",
+      "description": "Vodoinstalaterski zapisnik o hitnoj intervenciji: mjesto puknuća, opseg štete i popravak s fotografijama i vremenom. PDF za klijenta i prijavu osiguranju.",
+      "h1": "Zapisnik o puknuću cijevi koji klijent može priložiti osiguranju.",
+      "lead": "Voda curi, svi su nervozni, a za dva dana osiguranje traži dokaze. Snimi puknuće, vlagu i popravak s vremenom i pošalji PDF čim zatvoriš ventil.",
+      "uvod": [
+        "Kod hitne intervencije zatečeno stanje traje desetak minuta. Čim zamijeniš komad cijevi i pokupiš vodu, dokaz štete nestane. Klijent tada ostane s računom na kojem piše „popravak cijevi” i procjeniteljem koji pita gdje je točno puklo i zašto.",
+        "Zapisnik s fotografijom puknuća, opisom uzroka i vremenom dolaska daje klijentu nešto što može priložiti prijavi štete. Tebi ostaje dokaz da si popravio ono što je puklo i da ostatak stare instalacije nisi dirao."
+      ],
+      "sporovi": [
+        {"naslov": "Osiguranje traži uzrok, a cijevi više nema", "tekst": "Slikaj puknuće izbliza, zatim s metrom ili rukom radi mjerila, pa zamijenjeni komad na podu. U opis upiši uzrok koji vidiš: korozija, smrzavanje, bušenje ili popustio spoj."},
+        {"naslov": "Opet curi, ali na drugom mjestu", "tekst": "Kod starih instalacija nakon popravka jednog mjesta često popusti sljedeće slabo. Fotografija i oznaka mjesta popravka pokazuju da nije popustio tvoj spoj."},
+        {"naslov": "Šteta kod susjeda ispod", "tekst": "Mrlja na stropu donjeg stana snimljena isti dan, s vremenom, povezuje uzrok i posljedicu. Kasnije je to teško rekonstruirati."}
+      ],
+      "snimke": [
+        {"faza": "Prije početka", "stavke": ["Prostorija sa širim opsegom vode i vlage", "Mjesto curenja izbliza", "Stanje vodomjera i zatvoren glavni ventil"]},
+        {"faza": "Dok je otvoreno", "stavke": ["Otvoren zid ili pod s vidljivom cijevi", "Uklonjeni oštećeni komad", "Novi spoj prije zatvaranja"]},
+        {"faza": "Prije odlaska", "stavke": ["Manometar tijekom tlačne probe", "Suho mjesto popravka nakon otvaranja vode", "Počišćen prostor i preostala šteta"]}
+      ],
+      "koraci": [
+        "Upiši klijenta i vrijeme dolaska. Vrsta posla može biti samo „hitna intervencija, puknuće cijevi”.",
+        "Snimi puknuće i vlagu prije popravka te novi spoj i probu nakon njega.",
+        "Potpiši i pošalji. Klijent isti PDF prosljeđuje upravitelju zgrade ili osiguranju."
+      ],
+      "napomena": {"naslov": "Što ovaj zapisnik ne zamjenjuje", "tekst": "O pokriću i visini štete odlučuje osiguratelj, prema polici i vlastitom očevidu. Zapisnik nije procjena štete ni nalaz sudskog vještaka, nego vjerodostojan opis onoga što je majstor zatekao i popravio. Klijent neka prije sušenja i bojenja pita osiguranje trebaju li izaći na očevid."},
+      "primjer": {
+        "obrt": "Vodoinstalater Knežević", "adresa_obrta": "Osječka 33, 51000 Rijeka", "tel": "091 234 5678",
+        "broj": "2026-088", "datum": "12. 1. 2026.", "klijent": "Damir Šimić", "adresa": "Vukovarska 71, Rijeka",
+        "vrsta": "Hitna sanacija puknuća cijevi", "vrijeme": "19:20–21:45",
+        "prije": {"opis": "korozija, puknuće dovoda ispod sudopera", "sat": "19:31", "alt": "Ilustracija: puknuta cijev ispod sudopera iz koje curi voda"},
+        "poslije": {"opis": "zamijenjeno 40 cm cijevi i ventil", "sat": "21:22", "alt": "Ilustracija: nova cijev i ventil, suho dno ormarića"},
+        "lista": ["Glavni ventil zatvoren pri dolasku", "Oštećeni dio cijevi zamijenjen", "Tlačna proba bez pada tlaka", "Voda pokupljena, prostor suh", "Zamijenjeni dio ostavljen klijentu"]
+      },
+      "faq": [
+        {"p": "Što osiguranje obično traži kod izljeva vode?", "o": "Najčešće prijavu štete, fotografije oštećenja, opis uzroka i račun ili potvrdu izvođača o popravku. Točan popis ovisi o osiguratelju i polici. Zapisnik s datumom, uzrokom i fotografijama pokriva dio koji može potvrditi samo majstor."},
+        {"p": "Kako da opišem uzrok ako nisam siguran?", "o": "Napiši ono što vidiš, ne ono što pretpostavljaš: „uzdužna pukotina na pocinčanoj cijevi, vidljiva korozija”. Ako uzrok nije moguće utvrditi bez otvaranja zida, upravo to i napiši."},
+        {"p": "Treba li klijent potpisati zapisnik?", "o": "Nije nužno, ali pomaže. Klijent se može potpisati prstom na tvom mobitelu. Ako nije na adresi, pošalješ mu PDF, a on poruku potvrdi odgovorom."},
+        {"p": "Mogu li raditi zapisnik u podrumu bez signala?", "o": "Da, sve osim slanja radi bez interneta. PDF ostaje spremljen u mobitelu i pošalješ ga kad izađeš iz podruma."}
+      ],
+      "alat_kalkulator": "Noćni izlazak nije isto što i dogovoreni termin. Izračunaj najnižu cijenu izlaska na teren.",
+      "alat_demo": "Slikaj puknuće i popravak i odmah preuzmi PDF.",
+      "srodne": ["zapisnik-centralno-grijanje-kotlovnice", "zapisnik-keramicarski-radovi", "zapisnik-upravitelji-zgrada"]
+    },
+    {
+      "slug": "primopredajni-zapisnik-elektroinstalacije",
+      "slika": "elektro",
+      "kratko": "Elektroinstalacije",
+      "sazetak": "Trase prije žbukanja, ormar s oznakama i primopredaja radova.",
+      "title": "Primopredajni zapisnik za elektroinstalacije | FotoZapisnik",
+      "description": "Primopredajni zapisnik za električare: trase prije žbukanja, označen razvodni ormar, kontrolna lista i potpis klijenta u A4 PDF-u. Android, radi bez interneta.",
+      "h1": "Primopredajni zapisnik za elektroinstalacije, sa slikom svake trase.",
+      "lead": "Snimi kabele prije žbukanja i ormar s oznakama, prođi listu i daj klijentu na potpis. Sljedeći koji buši zid znat će kuda struja prolazi.",
+      "uvod": [
+        "Električar odradi pola posla prije nego što zidar zatvori šliceve. Od tog trenutka nitko više ne vidi vodoravnu trasu na visini od trideset centimetara ni dozu iza kuhinje. Kad klijent za godinu dana vijkom pogodi kabel, pita električara, a ne police koje je sam vješao.",
+        "Slika otvorenog zida s metrom u kadru najjeftinija je dokumentacija izvedenog stanja. Uz nju ide slika ormara s ispisanim strujnim krugovima i potpis klijenta da je preuzeo radove i zna čemu služi koja sklopka."
+      ],
+      "sporovi": [
+        {"naslov": "Probušen kabel nakon useljenja", "tekst": "Fotografija trase s metrom i vidljivim rubom prozora ili vrata pokazuje gdje je kabel. Klijent je dobio u PDF-u na dan primopredaje."},
+        {"naslov": "„Ta utičnica nikad nije radila.”", "tekst": "Stavka „svi izvodi ispitani pod naponom” s datumom i potpisom razdvaja kvar pri predaji od kvara koji je nastao kasnije."},
+        {"naslov": "Dodatni izvodi koje nitko nije dogovorio", "tekst": "Dva izvoda više u kuhinji i priključak za punjač upiši u napomenu istog dana. Kad ih klijent vidi u potpisanom zapisniku, lakše ih je i naplatiti."}
+      ],
+      "snimke": [
+        {"faza": "Prije početka", "stavke": ["Postojeći ormar i stanje osigurača", "Zidovi i mjesta novih izvoda", "Vidljiva oštećenja i stara aluminijska instalacija"]},
+        {"faza": "Dok je otvoreno", "stavke": ["Trase u šlicevima s metrom u kadru", "Razvodne doze prije zatvaranja", "Izjednačenje potencijala u kupaonici"]},
+        {"faza": "Prije odlaska", "stavke": ["Ormar otvoren, s oznakama strujnih krugova", "Montirane sklopke i utičnice po prostorijama", "Ispitna tipka i natpis zaštitnog uređaja (RCD)"]}
+      ],
+      "koraci": [
+        "Napravi prvi zapisnik kod zatvaranja šliceva, a drugi kod završne montaže.",
+        "Snimi trase i ormar, označi svoju listu: krugovi, oznake, proba, upute.",
+        "Klijent potpiše preuzimanje prstom, a PDF dobije na mobitel prije nego što se razdvojite."
+      ],
+      "napomena": {"naslov": "Što ovaj zapisnik ne zamjenjuje", "tekst": "Zapisnik o završnom pregledu i ispitivanju električne instalacije propisuje Tehnički propis za niskonaponske električne instalacije (NN 5/2010), a sadržaj određuje norma HRN HD 60364-6. Otpor izolacije, petlju kvara i ispitivanje RCD-a upisuje osoba ovlaštena za ta mjerenja. FotoZapisnik pokriva primopredaju i fotografije izvedenog stanja."},
+      "primjer": {
+        "obrt": "Elektro obrt Novak", "adresa_obrta": "Zagrebačka 19, 42000 Varaždin", "tel": "091 234 5678",
+        "broj": "2026-029", "datum": "3. 6. 2026.", "klijent": "Petra i Luka Hodak", "adresa": "Kolodvorska 8, Varaždin",
+        "vrsta": "Zamjena razvodnog ormara", "vrijeme": "08:00–13:30",
+        "prije": {"opis": "stari ormar, krugovi bez oznaka", "sat": "08:12", "alt": "Ilustracija: stari razvodni ormar s neurednim vodičima"},
+        "poslije": {"opis": "novi ormar, 12 krugova označeno", "sat": "13:05", "alt": "Ilustracija: novi razvodni ormar s označenim osiguračima"},
+        "lista": ["Strujni krugovi označeni u ormaru", "Zaštitni uređaj (RCD) ispitan tipkom", "Svi izvodi ispitani pod naponom", "Spojevi pritegnuti, ormar zatvoren", "Klijentu objašnjeno isključenje"]
+      },
+      "faq": [
+        {"p": "Što sadrži primopredajni zapisnik za elektroradove?", "o": "Izvođača i naručitelja, adresu, opis izvedenih radova, popis strujnih krugova ili izvoda, uočene nedostatke s rokom otklanjanja, popis predane dokumentacije te datum i potpise obiju strana. Fotografije ormara i trasa čine ga puno korisnijim."},
+        {"p": "Je li primopredajni zapisnik isto što i atest?", "o": "Nije. Atest je kolokvijalni naziv za zapisnik o ispitivanju s izmjerenim vrijednostima, koji izrađuje ovlaštena osoba. Primopredajni zapisnik potvrđuje da su radovi predani klijentu i u kakvom su stanju bili."},
+        {"p": "Kako snimiti trase da kasnije budu korisne?", "o": "Drži metar u kadru, uhvati rub vrata, prozora ili poda i snimaj okomito na zid. Uz svaku fotografiju napiši prostoriju i zid, primjerice „kuhinja, zid prema hodniku”."},
+        {"p": "Mogu li napraviti zapisnik u dvije faze?", "o": "Da, i preporučujemo to. Prvi zapisnik napravi prije žbukanja, drugi nakon završne montaže. Svaki ima svoj redni broj, datum i fotografije, a oba ostaju pod istim klijentom u pretrazi."}
+      ],
+      "alat_kalkulator": "Cijena po izvodu vrijedi samo ako iza nje stoji satnica koja pokriva i nabavu i vožnju.",
+      "alat_demo": "Stavi sliku starog i novog ormara i pogledaj kako izgleda gotov PDF.",
+      "srodne": ["zapisnik-solarna-elektrana", "gradjevinski-fotozapisnik-nadzor", "zapisnik-servis-klime"]
+    },
+    {
+      "slug": "gradjevinski-fotozapisnik-nadzor",
+      "slika": "beton",
+      "kratko": "Građevinski radovi i nadzor",
+      "sazetak": "Skriveni radovi prije zatvaranja: armatura, izolacija, instalacije.",
+      "title": "Građevinski fotozapisnik za skrivene radove | FotoZapisnik",
+      "description": "Fotozapisnik skrivenih radova za izvođače i nadzor: armatura prije betoniranja, izolacija i instalacije. Fotografije s vremenom, lista i potpis u PDF-u.",
+      "h1": "Građevinski fotozapisnik za radove koje će beton pokriti.",
+      "lead": "Armatura, hidroizolacija i cijevi vide se jedan dan. Snimi ih prije zatvaranja, s vremenom i opisom, i nadzoru pošalji PDF umjesto dvadeset slika u poruci.",
+      "uvod": [
+        "Na gradilištu se svaki dan nešto trajno zatvori. Kad beton stigne u sedam, a nadzorni inženjer dolazi u deset, fotografije iz galerije nisu dovoljne: rasute su, bez opisa, pomiješane s privatnima i nitko ne zna na koju se etažu odnose.",
+        "Jedan fotozapisnik po fazi rješava to za nekoliko minuta. Ima broj, datum, vrijeme snimanja, opis svake fotografije i potpis odgovorne osobe. Koristi ga izvođač prema investitoru, podizvođač prema glavnom izvođaču i nadzor kao prilog vlastitoj evidenciji."
+      ],
+      "sporovi": [
+        {"naslov": "Skriveni radovi bez dokaza", "tekst": "Razmak vilica, zaštitni sloj i preklopi vide se samo do betoniranja. Slikaj ih s metrom u kadru i napiši os i etažu."},
+        {"naslov": "Podizvođač i glavni izvođač se ne slažu", "tekst": "Tko je probio izolaciju, hidroizolater ili instalater nakon njega? Zapisnik s vremenom pri predaji fronte rada pokazuje stanje u trenutku primopredaje."},
+        {"naslov": "Dodatni radovi koje investitor osporava", "tekst": "Zatečena stijena u iskopu ili trula greda u stropu snimljeni istog sata puno su jači argument od stavke u situaciji mjesec dana kasnije."}
+      ],
+      "snimke": [
+        {"faza": "Prije početka", "stavke": ["Zatečeno stanje i susjedne građevine", "Pristup, prilazna cesta i ograde", "Oznaka etaže ili osi u prvom kadru"]},
+        {"faza": "Dok je otvoreno", "stavke": ["Armatura s metrom: razmak, preklop, zaštitni sloj", "Hidroizolacija i detalji prodora", "Instalacije u podu i zidu prije estriha i žbuke"]},
+        {"faza": "Prije odlaska", "stavke": ["Izvedena faza iz istog kuta", "Zaštita svježih radova", "Očišćena i predana fronta rada"]}
+      ],
+      "koraci": [
+        "Jedan zapisnik po fazi: vrsta posla neka bude „armatura ploče, 1. kat, osi A–C”.",
+        "Snimi do dvanaest fotografija, svaku s opisom, i prođi svoju listu prije zatvaranja.",
+        "Potpiši i pošalji PDF nadzoru, investitoru ili uredu. Potpisana verzija više se ne mijenja."
+      ],
+      "napomena": {"naslov": "Što ovaj zapisnik ne zamjenjuje", "tekst": "Građevinski dnevnik vodi se elektronički u sustavu eGrađevinski dnevnik i ovjerava kvalificiranim elektroničkim potpisom. FotoZapisnik nije dnevnik i ne mijenja upise izvođača i nadzornog inženjera; služi kao uredan fotografski prilog i komunikacija među sudionicima. Potpis prstom nije kvalificirani elektronički potpis."},
+      "primjer": {
+        "obrt": "Gradnja Tomić d.o.o.", "adresa_obrta": "Industrijska 5, 31000 Osijek", "tel": "091 234 5678",
+        "broj": "2026-052", "datum": "21. 7. 2026.", "klijent": "Investitor: Marko Jurić", "adresa": "Sjenjak 22, Osijek",
+        "vrsta": "Armatura ploče, 1. kat, osi A–C", "vrijeme": "06:40–12:10",
+        "prije": {"opis": "armatura Ø10/15 cm, distanceri postavljeni", "sat": "06:52", "alt": "Ilustracija: armaturna mreža u oplati prije betoniranja"},
+        "poslije": {"opis": "ploča zalivena i zaglađena", "sat": "11:48", "alt": "Ilustracija: ista ploča nakon betoniranja"},
+        "lista": ["Razmak i promjer šipki prema planu", "Zaštitni sloj osiguran distancerima", "Prodori i cijevi postavljeni", "Oplata očišćena i navlažena", "Nadzor obaviješten prije betoniranja"]
+      },
+      "faq": [
+        {"p": "Što su skriveni radovi?", "o": "Radovi koje sljedeća faza trajno pokrije pa se kasnije ne mogu pregledati bez razaranja: armatura, temeljna hidroizolacija, toplinska izolacija ispod estriha, instalacije u zidu, sidrenje. Zato se pregledavaju i snimaju prije zatvaranja."},
+        {"p": "Može li FotoZapisnik zamijeniti građevinski dnevnik?", "o": "Ne može. Dnevnik je propisan i vodi se elektronički. Fotozapisnik koristi kao prilog, za obavijest nadzoru prije betoniranja ili za primopredaju između izvođača i podizvođača."},
+        {"p": "Kako imenovati fotografije na većem gradilištu?", "o": "Koristi isti redoslijed u svakom opisu: etaža, os ili prostorija, element. Na primjer „podrum, os B, prodor DN110”. U vrstu posla upiši fazu, pa je kasnije nađeš pretragom."},
+        {"p": "Gdje se čuvaju fotografije s gradilišta?", "o": "Samo na tvom mobitelu, bez oblaka i bez računa. Sigurnosnu kopiju svih zapisnika izrađuješ sam, u jednu datoteku, i spremiš je na računalo ili disk tvrtke."}
+      ],
+      "alat_kalkulator": "Za režijske sate i dodatne radove trebaš satnicu koju možeš obrazložiti investitoru.",
+      "alat_demo": "Za jednu fazu dovoljne su dvije slike: prije zatvaranja i poslije.",
+      "srodne": ["zapisnik-keramicarski-radovi", "zapisnik-krovopokrivacki-radovi", "primopredajni-zapisnik-elektroinstalacije"]
+    },
+    {
+      "slug": "zapisnik-upravitelji-zgrada",
+      "slika": "stube",
+      "kratko": "Upravitelji i održavanje zgrada",
+      "sazetak": "Radovi iz pričuve koje suvlasnici mogu vidjeti, ne samo platiti.",
+      "title": "Zapisnik o radovima u zgradi iz pričuve | FotoZapisnik",
+      "description": "Zapisnik o održavanju zgrade za upravitelje, domare i predstavnike suvlasnika: fotografije prije i poslije, lista i potpis. PDF za suvlasnike i arhivu.",
+      "h1": "Zapisnik o radovima iz pričuve koji suvlasnici razumiju.",
+      "lead": "Snimi kvar i popravak u zajedničkim dijelovima zgrade, daj predstavniku suvlasnika na potpis i isti PDF pošalji upravitelju. Manje pitanja na sastanku.",
+      "uvod": [
+        "Kad na sastanku suvlasnika netko pita zašto je popravak krova stajao toliko, račun sam po sebi ne pomaže. Većina suvlasnika nije vidjela ni kvar ni popravak. Zapisnik s dvije fotografije i popisom obavljenog odgovara na pitanje prije nego što postane svađa.",
+        "Od 2025. zgradama upravlja zajednica suvlasnika kao pravna osoba s vlastitim OIB-om. Predstavnik suvlasnika, među ostalim, izvješćuje suvlasnike o neplaniranim izdacima većima od 2.000 eura bez PDV-a. Uredna potvrda izvođača tu mu štedi vrijeme."
+      ],
+      "sporovi": [
+        {"naslov": "„Nitko nije ni bio.”", "tekst": "Redoviti pregled, čišćenje oluka ili zamjena žarulja obave se kad nikoga nema. Fotografije s vremenom i potpis domara pokazuju kad je posao obavljen."},
+        {"naslov": "Hitan popravak bez odluke", "tekst": "Kod puknuća cijevi u šahtu radi se odmah, a objašnjava poslije. Zatečeno stanje snimljeno prije popravka pokazuje zašto se nije moglo čekati."},
+        {"naslov": "Zajednički dio ili privatni stan", "tekst": "Je li pukla vertikala ili priključak u stanu, odlučuje tko plaća. Fotografija mjesta kvara u odnosu na ventil stana to često razjasni."}
+      ],
+      "snimke": [
+        {"faza": "Prije početka", "stavke": ["Kvar izbliza i širi kadar prostora", "Oznaka ulaza, etaže ili stubišta", "Opasnost za stanare, ako postoji"]},
+        {"faza": "Dok je otvoreno", "stavke": ["Uzrok kvara nakon otvaranja", "Zamijenjeni dijelovi", "Zatečeno stanje susjednih instalacija"]},
+        {"faza": "Prije odlaska", "stavke": ["Popravljeno mjesto iz istog kuta", "Očišćeno stubište ili podest", "Obavijest stanarima na ploči"]}
+      ],
+      "koraci": [
+        "Kao klijenta upiši zajednicu suvlasnika i adresu zgrade, a u opis ulaz i etažu.",
+        "Snimi kvar i popravak, označi obavljeno i u napomenu dodaj što treba planirati.",
+        "Predstavnik suvlasnika potpiše na licu mjesta, a PDF ide njemu i upravitelju."
+      ],
+      "napomena": {"naslov": "Što ovaj zapisnik ne zamjenjuje", "tekst": "Zapisnik izvođača nije odluka suvlasnika, godišnji program održavanja ni zapisnik sa sastanka. Periodične preglede dizala, plinskih i električnih instalacija ili sustava za dojavu požara rade ovlaštene osobe i o njima izdaju vlastite dokumente. FotoZapisnik dokumentira obavljeni posao."},
+      "primjer": {
+        "obrt": "Održavanje Lončar", "adresa_obrta": "Dubrava 101, 10040 Zagreb", "tel": "091 234 5678",
+        "broj": "2026-113", "datum": "5. 10. 2026.", "klijent": "Zajednica suvlasnika Kralja Tomislava 9", "adresa": "Ulaz B, Zagreb",
+        "vrsta": "Popravak oštećenog ulaznog stubišta", "vrijeme": "07:15–11:30",
+        "prije": {"opis": "odlomljen rub dviju stuba, opasnost od pada", "sat": "07:24", "alt": "Ilustracija: ulazno stubište s odlomljenim rubovima"},
+        "poslije": {"opis": "rubovi sanirani, protuklizna traka", "sat": "11:10", "alt": "Ilustracija: popravljeno stubište s protukliznim trakama"},
+        "lista": ["Mjesto rada ograđeno", "Oštećeni beton uklonjen i saniran", "Protuklizne trake postavljene", "Rasvjeta ulaza provjerena", "Otpad odvezen, ulaz počišćen"]
+      },
+      "faq": [
+        {"p": "Tko u zgradi potpisuje zapisnik o obavljenim radovima?", "o": "Najčešće predstavnik suvlasnika ili osoba koju odredi upravitelj, ovisno o ugovoru o upravljanju. Izvođač se potpiše uvijek. Ako nikoga nema na lokaciji, PDF pošalješ, a primitak ti potvrde porukom."},
+        {"p": "Kako suvlasnicima pokazati na što je potrošena pričuva?", "o": "Uz račun priloži zapisnik s fotografijama prije i poslije. PDF se može poslati e-mailom, ispisati za oglasnu ploču ili priložiti godišnjem izvještaju predstavnika. Prije objave na ploči provjeri da na slikama nema osobnih podataka stanara."},
+        {"p": "Može li se zapisnik koristiti za redovite obilaske?", "o": "Da. Složi listu za obilazak, primjerice rasvjeta, ulazna vrata, oluci, podrum i krov, i spremi je kao zadanu. Svaki obilazak dobije svoj broj i datum, pa je povijest pregleda uredna."},
+        {"p": "Može li više domara raditi u istoj aplikaciji?", "o": "Svaki domar radi na svom mobitelu i ima svoje zapisnike; aplikacija nema zajednički oblak ni korisničke račune. U praksi svatko pošalje PDF u ured, gdje se spremaju u mapu po zgradama."}
+      ],
+      "alat_kalkulator": "Domari i mali izvođači često podcijene vožnju između zgrada. Provjeri svoju satnicu.",
+      "alat_demo": "Za jedan popravak u ulazu dovoljan je i besplatni web zapisnik.",
+      "srodne": ["zapisnik-vodoinstalater-sanacija", "zapisnik-krovopokrivacki-radovi", "zapisnik-odrzavanje-ciscenje-apartmana"]
+    },
+    {
+      "slug": "zapisnik-montaza-stolarije",
+      "slika": "prozor",
+      "kratko": "Montaža stolarije i sjenila",
+      "sazetak": "Stakla, profili i okovi bez ogrebotina, potvrđeni na dan ugradnje.",
+      "title": "Zapisnik o montaži PVC i ALU stolarije (PDF) | FotoZapisnik",
+      "description": "Primopredajni zapisnik za montažu prozora, vrata i sjenila: stakla bez ogrebotina, podešeni okovi i potpis klijenta. Zaustavi naknadne reklamacije.",
+      "h1": "Primopredaja prozora i vrata prije nego što se pojavi ogrebotina.",
+      "lead": "Snimi staklo, profile i okove na dan ugradnje i daj klijentu na potpis. Ono što kasnije ogrebu ličioci i keramičari više nije tvoja reklamacija.",
+      "uvod": [
+        "Nakon montaže stolarije na objekt dolaze svi ostali: žbuker, ličilac, keramičar, dostava kuhinje. Tri tjedna kasnije klijent skine zaštitnu foliju, vidi ogrebotinu na staklu i nazove montera, jer je njegov broj na računu.",
+        "Pregled stakla i profila pri predaji traje deset minuta. Ako je popraćen fotografijama i potpisom, jasno je što je bilo ispravno na dan ugradnje. Isti zapisnik pokriva i ono što se kasnije ne vidi: pjenu, trake i sidrenje prije zatvaranja špaleta."
+      ],
+      "sporovi": [
+        {"naslov": "Ogrebotina otkrivena tjednima kasnije", "tekst": "Snimi svako veće staklo pod kutom, uz prirodno svjetlo, i u listu dodaj „stakla pregledana s klijentom”. Potpis uz tu stavku mijenja razgovor."},
+        {"naslov": "„Propuše, krivo je ugrađeno.”", "tekst": "Fotografije brtvene trake, pjene i sidrenih mjesta prije zatvaranja pokazuju kako je spoj izveden, bez skidanja obloge."},
+        {"naslov": "Oštećena špaleta ili klupčica", "tekst": "Kod zamjene u naseljenom stanu slikaj zid, parket i klupčicu prije vađenja starog okvira. Stara oštećenja tada ostaju stara."}
+      ],
+      "snimke": [
+        {"faza": "Prije početka", "stavke": ["Stari prozor i špaleta s obje strane", "Pod i namještaj uz otvor", "Isporučeni elementi u ambalaži i eventualna transportna oštećenja"]},
+        {"faza": "Dok je otvoreno", "stavke": ["Sidrenje i podlošci ispod okvira", "Brtvene trake i ispuna fuge", "Okvir s libelom u kadru"]},
+        {"faza": "Prije odlaska", "stavke": ["Staklo i profili bez oštećenja, bez folije", "Krilo otvoreno i otklopljeno", "Sjenilo ili komarnik u krajnjim položajima"]}
+      ],
+      "koraci": [
+        "Upiši klijenta i broj pozicija, primjerice „6 prozora i balkonska vrata”.",
+        "Snimi otvore prije i poslije te s klijentom prođi stakla, okove i sjenila.",
+        "Klijent potpiše primopredaju prstom i odmah dobije PDF."
+      ],
+      "napomena": {"naslov": "Što ovaj zapisnik ne zamjenjuje", "tekst": "Izjave o svojstvima proizvoda, energetske podatke stakla i jamstveni list daje proizvođač i predaju se klijentu zasebno. Zapisnik ne isključuje odgovornost za skrivene nedostatke ugradnje; potvrđuje vidljivo stanje i opseg radova na dan primopredaje."},
+      "primjer": {
+        "obrt": "Montaža Blažević", "adresa_obrta": "Karlovačka 62, 47000 Karlovac", "tel": "091 234 5678",
+        "broj": "2026-036", "datum": "14. 4. 2026.", "klijent": "Nikolina Grgić", "adresa": "Senjska 3, Karlovac",
+        "vrsta": "Zamjena 6 PVC prozora s roletama", "vrijeme": "08:00–17:20",
+        "prije": {"opis": "drveni prozor, istrošena brtva", "sat": "08:14", "alt": "Ilustracija: stari drveni prozor s oljuštenom bojom"},
+        "poslije": {"opis": "novi PVC prozor, staklo bez oštećenja", "sat": "16:41", "alt": "Ilustracija: novi bijeli PVC prozor"},
+        "lista": ["Okviri ugrađeni u vagu i sidreni", "Spoj zabrtvljen trakom i pjenom", "Krila i okovi podešeni", "Stakla pregledana s klijentom", "Stara stolarija odvezena"]
+      },
+      "faq": [
+        {"p": "Kako se zaštititi od reklamacija na ogrebana stakla?", "o": "Zajedno s klijentom pregledaj stakla bez zaštitne folije, na dnevnom svjetlu, i snimi ih. Stavku „stakla pregledana s klijentom” označi u listi i daj zapisnik na potpis. Ako nešto nađete, upiši to s rokom otklanjanja."},
+        {"p": "Što ako klijent nije na adresi u trenutku završetka?", "o": "Snimi detaljnije fotografije, potpiši se kao izvođač i pošalji PDF isti dan. Aplikacija u poruku dodaje molbu da klijent primitak potvrdi odgovorom, pa imaš pisani trag s datumom."},
+        {"p": "Treba li zapisnik za svaki prozor posebno?", "o": "Ne treba. Jedan zapisnik pokriva cijelu adresu, a do dvanaest fotografija rasporediš po pozicijama i opišeš. Za cijelu zgradu praktičniji je jedan zapisnik po stanu."},
+        {"p": "Vrijedi li isto za unutarnja vrata, rolete i komarnike?", "o": "Da, samo promijeni kontrolnu listu: podešene šarke i prihvatnik, hod rolete bez zapinjanja, ispitan motor i daljinski upravljač, komarnik u okviru bez zazora."}
+      ],
+      "alat_kalkulator": "Cijena montaže po komadu ili metru: provjeri koliko ti stvarno ostane po satu.",
+      "alat_demo": "Stari prozor, novi prozor, tri kvačice i PDF je gotov.",
+      "srodne": ["gradjevinski-fotozapisnik-nadzor", "zapisnik-keramicarski-radovi", "zapisnik-upravitelji-zgrada"]
+    },
+    {
+      "slug": "zapisnik-keramicarski-radovi",
+      "slika": "tus",
+      "kratko": "Keramičari i kupaonice",
+      "sazetak": "Hidroizolacija u dva sloja snimljena prije lijepljenja pločica.",
+      "title": "Zapisnik za keramičare: dokaz hidroizolacije | FotoZapisnik",
+      "description": "Keramičarski zapisnik s fotografijama hidroizolacije u dva sloja, traka u kutovima i gotovih pločica. Potpisan A4 PDF za klijenta, izrađen na mobitelu.",
+      "h1": "Dokaži hidroizolaciju prije nego što je pokriju pločice.",
+      "lead": "Prvi sloj, trake u kutovima, drugi sloj. Snimi svaki s vremenom, pa zalijepi pločice bez brige. Klijent u PDF-u vidi ono što je platio, a više se ne vidi.",
+      "uvod": [
+        "Kad u stanu ispod kupaonice izbije vlaga, prvo pitanje glasi: je li uopće napravljena hidroizolacija? Odgovor je ispod ljepila i keramike. Bez fotografije jedini način provjere je razbijanje, a trošak u pravilu padne na onoga tko nema dokaz.",
+        "Dva premaza u različitim bojama ili smjerovima, brtvena traka na spoju zida i poda, manšete oko cijevi i sifona: pet fotografija snimljenih u dva dana. Vrijeme na slikama usput pokazuje i da se između slojeva stvarno čekalo sušenje."
+      ],
+      "sporovi": [
+        {"naslov": "Vlaga kod susjeda ispod", "tekst": "Zapisnik s oba sloja, trakama i manšetama usmjerava potragu na pravi uzrok, često na cijev, sifon ili silikon, umjesto na tvoju izolaciju."},
+        {"naslov": "Pločica „zvoni” ili pukne", "tekst": "Zabilježi podlogu prije lijepljenja: stari estrih, pukotine, ravnost pod letvom i predpremaz. Ako je klijent odbio izravnavanje, upiši i to."},
+        {"naslov": "Razlika u nijansi i rezovima", "tekst": "Snimi šaržu na kutiji i raspored fuga koji je klijent odobrio prije lijepljenja. Kasnije nema rasprave tko je odlučio gdje ide rezana pločica."}
+      ],
+      "snimke": [
+        {"faza": "Prije početka", "stavke": ["Podloga nakon čišćenja, s letvom ili libelom", "Položaj cijevi, odvoda i kanalice", "Kutije pločica s vidljivom šaržom"]},
+        {"faza": "Dok je otvoreno", "stavke": ["Prvi sloj hidroizolacije", "Traka u kutovima i manšete oko prodora", "Drugi sloj, nakon sušenja prvog"]},
+        {"faza": "Prije odlaska", "stavke": ["Gotove plohe i fuge", "Silikon na spojevima i oko sanitarija", "Proba odvodnje: voda otječe prema kanalici"]}
+      ],
+      "koraci": [
+        "Prvi zapisnik napravi za hidroizolaciju, drugi za gotovu kupaonicu.",
+        "Snimi oba sloja i detalje; u opis upiši proizvod i dan nanošenja.",
+        "Potpiši i pošalji klijentu prije lijepljenja, dok još može doći i pogledati."
+      ],
+      "napomena": {"naslov": "Što ovaj zapisnik ne zamjenjuje", "tekst": "Tehnički list proizvoda određuje debljinu sloja, potrošnju i vrijeme sušenja, a slika ih ne može izmjeriti. Ako investitor ili nadzor traži probu vodom ili mjerenje debljine, rezultat upiši u napomenu ili priloži zasebno. FotoZapisnik dokazuje da su slojevi i detalji izvedeni."},
+      "primjer": {
+        "obrt": "Keramika Pavić", "adresa_obrta": "Radnička 27, 10000 Zagreb", "tel": "091 234 5678",
+        "broj": "2026-024", "datum": "11. 3. 2026.", "klijent": "Tomislav Matić", "adresa": "Savska 118, Zagreb",
+        "vrsta": "Hidroizolacija i pločice, tuš zona", "vrijeme": "08:00–16:00",
+        "prije": {"opis": "drugi sloj hidroizolacije, trake u kutovima", "sat": "08:09", "alt": "Ilustracija: tuš zona s plavom hidroizolacijom i trakama u kutovima"},
+        "poslije": {"opis": "pločice postavljene i fugirane", "sat": "15:37", "alt": "Ilustracija: ista tuš zona s postavljenim pločicama"},
+        "lista": ["Podloga čista, suha i premazana", "Hidroizolacija nanesena u 2 sloja", "Traka u kutovima i manšete na cijevima", "Pad prema odvodu provjeren", "Fuge i silikon izvedeni"]
+      },
+      "faq": [
+        {"p": "Kako dokazati da je hidroizolacija izvedena u dva sloja?", "o": "Snimi prvi sloj kad se osuši, zatim drugi, po mogućnosti u drugoj nijansi ili nanesen u drugom smjeru. Dodaj izbliza traku u kutu i manšetu oko cijevi. Aplikacija uz fotografiju ispiše vrijeme snimanja, pa se vidi razmak između slojeva."},
+        {"p": "Kada poslati zapisnik klijentu?", "o": "Prije lijepljenja pločica. Klijent tada može doći pogledati, pitati ili tražiti nadzor. Zapisnik poslan nakon mjesec dana puno manje vrijedi."},
+        {"p": "Treba li hidroizolacija u cijeloj kupaonici?", "o": "Opseg određuju projekt, sustav proizvođača i dogovor s investitorom. Mokre zone, pod i spojevi zida i poda najkritičniji su. U zapisnik jasno napiši koje su plohe premazane i do koje visine."},
+        {"p": "Mogu li slikati sve faze adaptacije?", "o": "Da. Za svaku fazu napravi novi zapisnik: rušenje i zatečeno stanje, instalacije, hidroizolacija, pločice. Svaki ima do dvanaest fotografija i svoj redni broj."}
+      ],
+      "alat_kalkulator": "Cijena po kvadratu lijepo zvuči dok ne pretvoriš hidroizolaciju i čekanje u sate.",
+      "alat_demo": "Snimi izolaciju i gotove pločice i pošalji klijentu PDF još danas.",
+      "srodne": ["zapisnik-vodoinstalater-sanacija", "gradjevinski-fotozapisnik-nadzor", "zapisnik-montaza-stolarije"]
+    },
+    {
+      "slug": "zapisnik-krovopokrivacki-radovi",
+      "slika": "krov",
+      "kratko": "Krovopokrivači i limari",
+      "sazetak": "Sljemen, opšavi i uvale za vlasnika koji se ne penje na krov.",
+      "title": "Zapisnik za krovopokrivače i limare s fotografijama | FotoZapisnik",
+      "description": "Pokaži vlasniku sljemen, opšav dimnjaka i uvalu bez penjanja na krov. Fotografije prije i poslije, kontrolna lista i potpis u jednom A4 PDF-u.",
+      "h1": "Vlasnik se ne penje na krov. Pokaži mu ga u PDF-u.",
+      "lead": "Snimi sljemen, opšav dimnjaka i uvalu prije i poslije. Isti PDF prvo proda popravak, a zatim dokaže da je napravljen.",
+      "uvod": [
+        "Krov je jedini dio kuće koji vlasnik kupuje na riječ. Kad mu odozdo kažeš da je opšav dimnjaka popustio i da treba nova uvala, čuje samo cijenu. Kad mu pošalješ sliku rupe u limu, pita kad možeš početi.",
+        "Zato krovopokrivaču zapisnik služi dvaput. Prvi put nakon pregleda, kao obrazloženje ponude. Drugi put nakon radova, kao dokaz da su sljemenjaci učvršćeni, snjegobrani na mjestu i crijep složen, uz fotografije koje inače nitko osim tebe ne bi vidio."
+      ],
+      "sporovi": [
+        {"naslov": "„Curilo je i prije, curi i sada.”", "tekst": "Slikaj svako popravljeno mjesto prije i poslije i u opisu navedi plohu. Ako nakon oluje prokapa na drugom kraju, vidi se da to mjesto nije bilo dio posla."},
+        {"naslov": "Oštećenje od tuče ili vjetra", "tekst": "Osiguranju trebaju fotografije pokrova snimljene što prije nakon nevremena. Zapisnik s datumom i tvojim opisom vlasnik priloži uz prijavu štete."},
+        {"naslov": "Ostavljeni komadi i oštećen oluk", "tekst": "Snimi oluke, fasadu i dvorište prije skele i nakon odvoza. Pokrivaču se često pripiše sve što se u dvorištu slomi."}
+      ],
+      "snimke": [
+        {"faza": "Prije početka", "stavke": ["Cijela ploha iz jednog kuta", "Oštećeni crijep, lim ili sljemen izbliza", "Potkrovlje s tragovima vlage"]},
+        {"faza": "Dok je otvoreno", "stavke": ["Letve, folija i stanje rogova", "Podloga uvale prije polaganja lima", "Prodori i manšete prije pokrivanja"]},
+        {"faza": "Prije odlaska", "stavke": ["Sljemen i grebeni nakon učvršćivanja", "Opšav dimnjaka i uvala", "Oluci očišćeni, dvorište pospremljeno"]}
+      ],
+      "koraci": [
+        "Pri pregledu snimi oštećenja i zapisnik priloži ponudi.",
+        "Nakon radova snimi ista mjesta iz istog kuta i označi listu.",
+        "Potpiši se na skeli ili u kombiju i pošalji. Vlasnik krov vidi na mobitelu."
+      ],
+      "napomena": {"naslov": "Sigurnost je ispred fotografije", "tekst": "Slikaj samo kad si osiguran i stabilno stojiš; mobitel drži na uzici ili snimaj sa skele. Zapisnik ne zamjenjuje mjere zaštite pri radu na visini, projekt zamjene krovne konstrukcije ni statički nalaz. Dokumentira stanje pokrova i izvedene radove."},
+      "primjer": {
+        "obrt": "Krovovi i limarija Jukić", "adresa_obrta": "Vinogradska 14, 44000 Sisak", "tel": "091 234 5678",
+        "broj": "2026-061", "datum": "27. 8. 2026.", "klijent": "Stjepan Radić", "adresa": "Zagrebačka 55, Petrinja",
+        "vrsta": "Popravak sljemena i opšava dimnjaka", "vrijeme": "07:00–14:15",
+        "prije": {"opis": "pomaknuti sljemenjaci, nedostaju dva crijepa", "sat": "07:18", "alt": "Ilustracija: krov s pomaknutim sljemenom i crijepom koji nedostaje"},
+        "poslije": {"opis": "sljemen učvršćen, novi opšav dimnjaka", "sat": "13:44", "alt": "Ilustracija: isti krov s popravljenim sljemenom i novim opšavom"},
+        "lista": ["Oštećeni crijep zamijenjen", "Sljemenjaci mehanički učvršćeni", "Opšav dimnjaka izveden i zabrtvljen", "Uvale i oluci očišćeni", "Otpad odvezen, dvorište čisto"]
+      },
+      "faq": [
+        {"p": "Kako fotografijama prodati popravak krova?", "o": "Snimi tri kadra: cijelu plohu, oštećenje izbliza i posljedicu u potkrovlju. Uz svaki napiši jednu rečenicu običnim jezikom. Vlasnik tada razumije zašto popravak ne može čekati i što točno plaća."},
+        {"p": "Pomaže li zapisnik kod prijave štete od nevremena?", "o": "Može pomoći jer sadrži datum, opis i fotografije oštećenja koje je pregledao majstor. O pokriću odlučuje osiguratelj prema polici, a često traži i vlastiti očevid prije trajnog popravka."},
+        {"p": "Mogu li koristiti fotografije snimljene dronom?", "o": "Da. Fotografiju prebaci u galeriju mobitela i odaberi je u aplikaciji. Vrijeme snimanja prikazuje se ako ga datoteka sadrži. Za let drona vrijede propisi o bespilotnim zrakoplovima."},
+        {"p": "Radi li aplikacija s rukavicama i na suncu?", "o": "Gumbi su veliki i kontrastni, ali za zaslon osjetljiv na dodir trebaju rukavice s vodljivim vrhovima. Fotografirati možeš na krovu, a opise i potpis dovršiti dolje. Započeti zapisnik te čeka."}
+      ],
+      "alat_kalkulator": "Skela, visina i dani kad pada kiša: izračunaj satnicu koja pokriva i izgubljene dane.",
+      "alat_demo": "Pošalji vlasniku sliku sljemena prije i poslije kao uredan PDF.",
+      "srodne": ["zapisnik-solarna-elektrana", "zapisnik-upravitelji-zgrada", "gradjevinski-fotozapisnik-nadzor"]
+    },
+    {
+      "slug": "zapisnik-centralno-grijanje-kotlovnice",
+      "slika": "bojler",
+      "kratko": "Grijanje, bojleri i kotlovnice",
+      "sazetak": "Godišnji servis bojlera, tlak sustava i stanje kotlovnice.",
+      "title": "Zapisnik o servisu plinskog bojlera i grijanja | FotoZapisnik",
+      "description": "Zapisnik o servisu plinskog bojlera i centralnog grijanja: fotografije izmjenjivača, tlak sustava, kontrolna lista i potpis. PDF i iz kotlovnice bez signala.",
+      "h1": "Zapisnik o servisu bojlera, napisan u kotlovnici bez signala.",
+      "lead": "Snimi izmjenjivač i manometar prije i poslije, označi listu i pošalji PDF čim se popneš iz podruma. Klijent ima potvrdu servisa kad mu je zatraže.",
+      "uvod": [
+        "Servisera grijanja zovu kad je hladno i kad se svima žuri. U studenom napraviš osam bojlera dnevno, a u siječnju te jedan klijent pita jesi li kod njega mijenjao ekspanzijsku posudu ili samo dopunio tlak. Bez zapisnika odgovaraš po sjećanju.",
+        "Kotlovnice su uz to najčešće u podrumu, gdje aplikacije koje traže internet jednostavno stanu. Zapisnik koji se u cijelosti napravi na mobitelu, bez veze, jedini je koji ćeš stvarno ispuniti na licu mjesta."
+      ],
+      "sporovi": [
+        {"naslov": "„Radio je dok ga niste dirali.”", "tekst": "Snimi zaslon s kodom greške i manometar prije nego što skineš poklopac. Zatečeni kvar tada ostaje zabilježen kao zatečen."},
+        {"naslov": "Tlak pada svaka dva tjedna", "tekst": "Upiši tlak na početku i na kraju servisa i preporuku, primjerice traženje propuštanja na instalaciji. Kad te pozovu opet, znaš odakle krećeš."},
+        {"naslov": "Preporuka koju je klijent odbio", "tekst": "Istrošenu ekspanzijsku posudu ili kamenac u izmjenjivaču snimi i napiši da je zamjena preporučena. Ako bojler stane usred zime, upozorenje je na papiru."}
+      ],
+      "snimke": [
+        {"faza": "Prije početka", "stavke": ["Zaslon s eventualnim kodom greške", "Manometar s tlakom hladnog sustava", "Natpisna pločica uređaja sa serijskim brojem"]},
+        {"faza": "Dok je otvoreno", "stavke": ["Plamenik i izmjenjivač prije čišćenja", "Zamijenjeni dijelovi: elektrode, brtve, posuda", "Hvatač nečistoće i filtar grijanja"]},
+        {"faza": "Prije odlaska", "stavke": ["Očišćen izmjenjivač", "Manometar nakon punjenja i odzračivanja", "Uređaj u radu, zatvoren poklopac"]}
+      ],
+      "koraci": [
+        "Upiši klijenta, model i serijski broj u opis posla.",
+        "Snimi manometar i izmjenjivač prije i poslije, označi listu i upiši tlakove.",
+        "Potpiši se, spremi PDF i pošalji ga čim uhvatiš signal."
+      ],
+      "napomena": {"naslov": "Što ovaj zapisnik ne zamjenjuje", "tekst": "Ispitivanje nepropusnosti i ispravnosti plinske instalacije u stanovima i kućama radi ovlašteni ispitivač najmanje jednom u deset godina i izdaje ispitni izvještaj. Dimnjačarski nalaz i ispis analize dimnih plinova također su zasebni dokumenti. FotoZapisnik je potvrda o obavljenom servisu uz njih."},
+      "primjer": {
+        "obrt": "Termo servis Kralj", "adresa_obrta": "Varaždinska 40, 40000 Čakovec", "tel": "091 234 5678",
+        "broj": "2026-134", "datum": "6. 11. 2026.", "klijent": "Marija Horvat", "adresa": "Travnik 11, Čakovec",
+        "vrsta": "Godišnji servis kondenzacijskog bojlera", "vrijeme": "10:30–12:00",
+        "prije": {"opis": "naslage na izmjenjivaču, tlak 0,6 bara", "sat": "10:41", "alt": "Ilustracija: otvoreni bojler s naslagama i manometrom na niskom tlaku"},
+        "poslije": {"opis": "izmjenjivač očišćen, tlak 1,5 bara", "sat": "11:47", "alt": "Ilustracija: isti bojler očišćen, manometar u zelenom području"},
+        "lista": ["Plamenik i izmjenjivač očišćeni", "Sifon kondenzata ispran i napunjen", "Tlak ekspanzijske posude provjeren", "Spojevi plina provjereni detektorom", "Grijanje i topla voda ispitani"]
+      },
+      "faq": [
+        {"p": "Što se upisuje u zapisnik o servisu plinskog bojlera?", "o": "Model i serijski broj, datum, zatečeno stanje i kod greške, očišćeni i zamijenjeni dijelovi, tlak sustava prije i poslije, provjera nepropusnosti spojeva na uređaju, proba rada i preporuke. Ispis analizatora dimnih plinova priloži zasebno ili ga fotografiraj."},
+        {"p": "Kada klijentu treba potvrda o servisu bojlera?", "o": "Distributeri plina pri ispitivanju plinske instalacije traže potvrdu ovlaštenog servisera o ispravnosti plinskih trošila, u pravilu ne stariju od godinu dana. Zapisnik može pratiti tvoju potvrdu, a oblik koji distributer prihvaća provjeri kod njega."},
+        {"p": "Kako dokumentirati kotlovnicu u zgradi?", "o": "Za svaki obilazak napravi zapisnik s fotografijama manometara, crpki, ekspanzijske posude i razvoda. Listu prilagodi postrojenju i spremi je kao zadanu, pa svaki obilazak ide istim redom."},
+        {"p": "Što ako u podrumu nema signala?", "o": "Ništa se ne mijenja. Aplikacija uopće nema dozvolu za internet, pa sve radi bez veze. PDF pošalješ iz kombija."}
+      ],
+      "alat_kalkulator": "U sezoni si pun, ljeti ne. Provjeri koja satnica pokriva cijelu godinu.",
+      "alat_demo": "Slikaj manometar prije i poslije i složi PDF u pregledniku.",
+      "srodne": ["zapisnik-servis-klime", "zapisnik-vodoinstalater-sanacija", "zapisnik-upravitelji-zgrada"]
+    },
+    {
+      "slug": "fotozapisnik-autolimarija-detailing",
+      "slika": "auto",
+      "kratko": "Autolimarija i detailing",
+      "sazetak": "Stanje vozila pri preuzimanju i predaji, ogrebotina po ogrebotina.",
+      "title": "Zapisnik o stanju vozila za limare i detailing | FotoZapisnik",
+      "description": "Zapisnik o preuzimanju i predaji vozila: ogrebotine, felge i kilometraža s fotografijama i potpisom vlasnika. PDF za autolimare, lakirere i detailing.",
+      "h1": "Zabilježi svaku ogrebotinu prije nego što preuzmeš ključ.",
+      "lead": "Obiđi vozilo s vlasnikom, snimi oštećenja i kilometražu i daj mu da potpiše. Pri predaji snimi isti kut i pokaži razliku.",
+      "uvod": [
+        "Vlasnik auto najpažljivije pogleda onog dana kad ga preuzme od tebe. Tek tada, pod reflektorima, opazi ogrebanu felgu i kamenčić na haubi koji su tu od prošlog ljeta. Ako pri zaprimanju nisi ništa zabilježio, teško je dokazati da nisu nastali kod tebe.",
+        "Zaprimanje s fotografijama traje pet minuta i ostavlja dojam ozbiljne radionice. Kod poliranja i keramičke zaštite radi i drugi posao: slika hologramskih tragova pod lampom prije i duboke crne boje poslije najbolja je reklama koju klijent sam proslijedi dalje."
+      ],
+      "sporovi": [
+        {"naslov": "„Te ogrebotine nije bilo.”", "tekst": "Kružni obilazak s po jednom slikom svake strane, felgi i vjetrobrana, uz potpis vlasnika pri zaprimanju, zatvara temu prije nego što se otvori."},
+        {"naslov": "Skriveno oštećenje ispod branika", "tekst": "Kad se branik skine i pojavi se savijen nosač, snimi ga odmah i pošalji vlasniku. Odobrenje dodatnog rada tako dobiješ prije lakiranja, ne nakon računa."},
+        {"naslov": "Stvari ostavljene u vozilu", "tekst": "Slika unutrašnjosti, kilometraže i razine goriva pri preuzimanju štedi neugodna pitanja o naočalama, novčiću i potrošenom gorivu."}
+      ],
+      "snimke": [
+        {"faza": "Pri preuzimanju", "stavke": ["Sve četiri strane i krov", "Postojeće ogrebotine, felge i stakla izbliza", "Kilometraža, gorivo i unutrašnjost"]},
+        {"faza": "Tijekom rada", "stavke": ["Oštećenje nakon skidanja dijelova", "Kit, temelj i priprema prije laka", "Zaslon mjerača debljine laka po panelu"]},
+        {"faza": "Pri predaji", "stavke": ["Isti kutovi kao pri preuzimanju", "Popravljeni panel pod svjetlom", "Spojevi panela i unutrašnjost"]}
+      ],
+      "koraci": [
+        "Upiši vlasnika, registraciju i kilometražu te prvi zapisnik napravi pri preuzimanju.",
+        "Snimi oštećenja prije i isti kut poslije; svaku ogrebotinu opiši položajem.",
+        "Vlasnik potpiše pri predaji, a PDF dobije na mobitel zajedno s ključem."
+      ],
+      "napomena": {"naslov": "Što ovaj zapisnik ne zamjenjuje", "tekst": "Procjenu štete po polici radi osiguratelj ili ovlašteni procjenitelj, a osiguranja često imaju vlastiti postupak fotografiranja prije popravka. FotoZapisnik je dogovor i dokaz između radionice i vlasnika. Fotografije s registracijom ne objavljuj na mrežama bez pristanka vlasnika."},
+      "primjer": {
+        "obrt": "Auto studio Barišić", "adresa_obrta": "Slavonska avenija 26, 10000 Zagreb", "tel": "091 234 5678",
+        "broj": "2026-072", "datum": "23. 6. 2026.", "klijent": "Filip Kos", "adresa": "Preuzimanje u radionici",
+        "vrsta": "Popravak vrata i poliranje, 84.210 km", "vrijeme": "08:00–16:45",
+        "prije": {"opis": "ogrebotina i udubljenje, prednja lijeva vrata", "sat": "08:11", "alt": "Ilustracija: automobil s ogrebotinom i udubljenjem na vratima"},
+        "poslije": {"opis": "vrata lakirana i polirana", "sat": "16:20", "alt": "Ilustracija: isti automobil bez oštećenja, sjajnog laka"},
+        "lista": ["Zatečena oštećenja pregledana s vlasnikom", "Nijansa laka provjerena na uzorku", "Spojevi panela ujednačeni", "Vozilo oprano, bez tragova paste", "Osobne stvari i ključ vraćeni"]
+      },
+      "faq": [
+        {"p": "Što snimiti pri zaprimanju vozila?", "o": "Sve četiri strane, krov, svaku felgu, vjetrobran, postojeća oštećenja izbliza, kilometražu i razinu goriva. Snimaj oprano vozilo i pri ravnomjernom svjetlu. Aplikacija prima do šest fotografija prije i šest poslije, pa manja oštećenja spoji u isti kadar."},
+        {"p": "Može li vlasnik potpisati stanje vozila na mobitelu?", "o": "Da, potpiše se prstom na zaslonu i potpis ulazi u PDF. To je slika potpisa kao potvrda između vas, a ne kvalificirani elektronički potpis. U redovnom radu radionice obično je to dovoljno jasan trag dogovora."},
+        {"p": "Kako prikazati rezultat poliranja na slici?", "o": "Isti panel snimi pod istom lampom i kutom prije i poslije, s odrazom svjetla u kadru. Isključi filtre i uljepšavanje na kameri jer fotografija treba biti dokaz, a ne reklama."},
+        {"p": "Treba li jedan zapisnik ili dva?", "o": "Za kratke poslove dovoljan je jedan, sa slikama prije i poslije. Ako vozilo ostaje više dana, napravi jedan pri preuzimanju, da vlasnik odmah potpiše zatečeno stanje, i drugi pri predaji."}
+      ],
+      "alat_kalkulator": "Paket detailinga traje dulje nego što piše u cjeniku. Provjeri satnicu iza paketa.",
+      "alat_demo": "Dvije slike istih vrata i PDF koji vlasnik rado proslijedi.",
+      "srodne": ["zapisnik-odrzavanje-ciscenje-apartmana", "zapisnik-montaza-stolarije", "zapisnik-servis-klime"]
+    },
+    {
+      "slug": "zapisnik-odrzavanje-ciscenje-apartmana",
+      "slika": "soba",
+      "kratko": "Čišćenje i održavanje apartmana",
+      "sazetak": "Dokaz vlasniku na WhatsApp nakon svake smjene gostiju.",
+      "title": "Zapisnik o čišćenju apartmana za vlasnika (PDF) | FotoZapisnik",
+      "description": "Nakon svake smjene gostiju pošalji vlasniku PDF: apartman prije i poslije čišćenja, kontrolna lista, oštećenja i vrijeme. Za čišćenje i property management.",
+      "h1": "Vlasnik nije na moru. Pošalji mu dokaz da je apartman spreman.",
+      "lead": "Snimi stanje nakon gostiju i spremljen apartman, označi listu i pošalji PDF na WhatsApp prije sljedeće prijave. Bez dvadeset slika i glasovnih poruka.",
+      "uvod": [
+        "Subota u srpnju: gosti izlaze u deset, novi dolaze u četiri, a ti imaš pet apartmana. Vlasnik je u Zagrebu ili Münchenu i zanima ga samo jedno: je li sve u redu. Dvadeset fotografija u razgovoru nitko ne može pronaći kad u rujnu stigne pritužba.",
+        "Jedan zapisnik po smjeni drži sve na okupu: kako je apartman zatečen, što je očišćeno, što nedostaje i u koliko sati je predan. Vlasnik dobije miran vikend, a ti razlog zašto si skuplji od nekoga tko samo javi „gotovo”."
+      ],
+      "sporovi": [
+        {"naslov": "Gost tvrdi da je zatekao prljavo", "tekst": "Fotografije kreveta, kupaonice i kuhinje s vremenom prije prijave vlasnik može priložiti kad odgovara na pritužbu ili recenziju."},
+        {"naslov": "Šteta koju su ostavili prethodni gosti", "tekst": "Razbijenu ploču ili mrlju na madracu snimi prije čišćenja. Platforme za smještaj traže brzu prijavu s dokazima, a sat vremena kasnije mrlje više nema."},
+        {"naslov": "„Koliko ste sati stvarno radili?”", "tekst": "Vrijeme početka i završetka u svakom zapisniku olakša mjesečni obračun, osobito kad apartman nakon zabave traži dvostruko više rada."}
+      ],
+      "snimke": [
+        {"faza": "Nakon odlaska gostiju", "stavke": ["Svaka prostorija iz vrata", "Oštećenja i mrlje izbliza", "Zaboravljene stvari gostiju"]},
+        {"faza": "Tijekom rada", "stavke": ["Kvarovi: slavina, klima, žarulja", "Potrošeno posuđe i rublje za zamjenu", "Stanje brojila, ako se obračunava"]},
+        {"faza": "Prije nove prijave", "stavke": ["Namješten krevet i čista kupaonica", "Kuhinja i hladnjak iznutra", "Terasa, ključevi i zaključana vrata"]}
+      ],
+      "koraci": [
+        "Upiši vlasnika, naziv apartmana i vrijeme dolaska.",
+        "Snimi zatečeno i spremljeno stanje i označi svoju listu za čišćenje.",
+        "Pošalji PDF vlasniku na WhatsApp ili Viber i kreni na sljedeću adresu."
+      ],
+      "napomena": {"naslov": "Privatnost gostiju", "tekst": "Snimaj prostor, a ne osobe, dokumente ili osobne stvari gostiju više nego što je nužno za opis. Zapisnik ne zamjenjuje prijavu gostiju u sustav eVisitor, a rok i način prijave štete platformi provjeri u njezinim pravilima. Fotografije ostaju na tvom mobitelu dok ih sam ne pošalješ."},
+      "primjer": {
+        "obrt": "Sjaj Dalmacija, Ana Bilić", "adresa_obrta": "Obala 12, 22000 Šibenik", "tel": "091 234 5678",
+        "broj": "2026-097", "datum": "18. 7. 2026.", "klijent": "Vlasnik: Robert Klein", "adresa": "Apartman Lavanda 2, Vodice",
+        "vrsta": "Čišćenje između gostiju", "vrijeme": "10:20–13:10",
+        "prije": {"opis": "zatečeno nakon odlaska gostiju", "sat": "10:26", "alt": "Ilustracija: spavaća soba s razbacanom posteljinom i otpadom"},
+        "poslije": {"opis": "spremno za prijavu u 16 sati", "sat": "12:58", "alt": "Ilustracija: ista soba s namještenim krevetom"},
+        "lista": ["Posteljina i ručnici zamijenjeni", "Kupaonica očišćena i dezinficirana", "Kuhinja i hladnjak čisti", "Oštećenja: nema", "Prostor zaključan, ključ u sefu"]
+      },
+      "faq": [
+        {"p": "Kako vlasniku dokazati da je apartman očišćen?", "o": "Pošalji mu jedan PDF s fotografijama prostorija prije i poslije, vremenom i označenom listom. To je preglednije od niza slika u razgovoru i lako se nađe kad zatreba, po datumu ili nazivu apartmana."},
+        {"p": "Što napraviti ako su gosti nešto oštetili?", "o": "Snimi oštećenje prije čišćenja, široko i izbliza, opiši ga i odmah pošalji zapisnik vlasniku. On tada ima dokaz s vremenom za prijavu platformi ili osiguranju unutar roka."},
+        {"p": "Mogu li složiti vlastitu kontrolnu listu za čišćenje?", "o": "Da. U Postavkama upišeš stavke koje provjeravaš u svakom apartmanu, primjerice podovi, kuhinja, kupaonica, posteljina, smeće i ključevi, i svaki novi zapisnik kreće s tom listom. Za pojedini apartman dodaš posebne želje vlasnika."},
+        {"p": "Može li zapisnik biti na engleskom ili njemačkom?", "o": "Nazivi polja u PDF-u su na hrvatskom. Opis posla, napomene i stavke liste upisuješ sam, pa ih za stranog vlasnika možeš napisati na njegovu jeziku."}
+      ],
+      "alat_kalkulator": "Pet apartmana u jednoj suboti: izračunaj cijenu koja pokriva i vožnju i praonicu.",
+      "alat_demo": "Za prvi apartman probaj besplatni web zapisnik s dvije slike.",
+      "srodne": ["zapisnik-upravitelji-zgrada", "fotozapisnik-autolimarija-detailing", "zapisnik-servis-klime"]
+    }
+  ]
+}
